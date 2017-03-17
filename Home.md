@@ -16,4 +16,6 @@ Aquesta response retorna les dades en format JSON, però podria tenir altres for
 
 Param | Values | Description
 -- | -- | --
-aaa | ffff | Registres de dades: { "dte": int,"barri": string, "quantitat": int  } 
+res | Array JSON [] | Registres de dades: { "dte": int, "barri": string, "quantitat": int  } 
+
+Per exemple, per buscar les dades del barri de Sant Pere, podriem cercar pel string "Sant": 
